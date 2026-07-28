@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar">
 
 <head>
 
@@ -7,6 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Salah & Rana Wedding</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
 
 <link rel="stylesheet" href="style.css">
 
@@ -16,50 +20,76 @@
 <body>
 
 
-<!-- Opening Envelope -->
+<!-- Video Background -->
+
+<video autoplay muted loop class="bg-video">
+
+<source src="images/wedding-bg.mp4" type="video/mp4">
+
+</video>
+
+
+
+<!-- Envelope -->
 
 <div id="intro">
 
-    <div class="envelope">
 
-        <img src="images/envelope.png" class="envelope-img">
+<div class="envelope">
 
-        <div class="wax-seal" onclick="openInvite()">
-            S & R
-        </div>
 
-    </div>
+<img src="images/envelope.png" class="envelope-img">
+
+
+<div class="click-area" onclick="openInvite()"></div>
+
+
+</div>
+
 
 </div>
 
 
 
-<!-- Wedding Invitation -->
+
+<!-- Invitation -->
+
 
 <div class="main">
 
 
-<h3>
+<div class="overlay"></div>
+
+
+
+<div class="content">
+
+
+<h3 class="fade">
 بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ
 </h3>
 
 
-<p class="ayah" dir="rtl">
 
-﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا 
+<p class="ayah fade" dir="rtl">
+
+﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
 لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾
 
 </p>
 
 
 
-<h1>
+<h1 class="names">
+
 Salah & Rana
+
 </h1>
 
 
 
-<p class="text">
+
+<p class="text fade">
 
 Together with our families,<br>
 we are delighted to invite you<br>
@@ -69,7 +99,9 @@ to celebrate our wedding.
 
 
 
-<div class="date">
+
+<div class="date fade">
+
 
 <div>
 
@@ -95,6 +127,7 @@ Monday
 
 
 
+
 <div>
 
 <strong>8:00 PM</strong>
@@ -110,16 +143,19 @@ Wedding
 
 
 
-<div id="countdown"></div>
+<a class="button">
 
-
-
-<a class="button" href="#">
 View Location
+
 </a>
 
 
+
 </div>
+
+
+</div>
+
 
 
 

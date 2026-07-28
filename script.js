@@ -1,48 +1,21 @@
 function openInvite(){
 
-    document.getElementById("intro").style.display="none";
 
-    document.querySelector(".main").style.display="block";
-
-}
+document.getElementById("intro").style.opacity="0";
 
 
 
-let weddingDate = new Date("October 12, 2026 20:00:00").getTime();
+setTimeout(function(){
 
 
-
-setInterval(function(){
-
-
-let now = new Date().getTime();
-
-let distance = weddingDate - now;
+document.getElementById("intro").style.display="none";
 
 
-let days = Math.floor(distance / (1000*60*60*24));
-
-let hours = Math.floor(
-(distance % (1000*60*60*24))/(1000*60*60)
-);
-
-
-let minutes = Math.floor(
-(distance % (1000*60*60))/(1000*60)
-);
-
-
-let seconds = Math.floor(
-(distance % (1000*60))/1000
-);
-
-
-
-document.getElementById("countdown").innerHTML =
-days + " Days " +
-hours + " Hours " +
-minutes + " Minutes " +
-seconds + " Seconds";
+document.querySelector(".main").style.display="block";
 
 
 },1000);
+
+
+
+}
